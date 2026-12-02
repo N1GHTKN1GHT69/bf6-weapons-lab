@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "detectedAt": "2026-11-29T13:07:49.119Z",
+  "detectedAt": "2026-12-02T01:52:29.418Z",
   "official": {
     "gameVersion": "2.1.2.5",
     "publishedDate": "2026-11-25",
     "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-5",
-    "contentHash": "efc8e1111bea838f399359a9a5f7a0fd232cf35bf2715eab6fa2e7c8cd30666b"
+    "contentHash": "3ce5d7589a75ed63409ba09695df41f938ac481d8bb36835a0b9bb40aaa916e3"
   },
   "verified": {
     "gameVersion": "1.4.1.5",
@@ -33,12 +33,12 @@
   "matchedTerms": [],
   "pending": {
     "upstreamCommit": "dae4505de8f79ff2ec0b69b67202cb9828d7b70d",
-    "rebuildRequestedAt": "2026-12-01T05:42:52.192Z"
+    "rebuildRequestedAt": "2026-12-02T01:52:29.418Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
     "blockedAt": "1.4.2.0",
-    "reconciledAt": "2026-11-29T13:07:52.142Z",
+    "reconciledAt": "2026-12-02T01:52:34.106Z",
     "patches": [
       {
         "version": "1.4.1.0",
