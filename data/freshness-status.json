@@ -33,7 +33,7 @@
   "matchedTerms": [],
   "pending": {
     "upstreamCommit": "dae4505de8f79ff2ec0b69b67202cb9828d7b70d",
-    "rebuildRequestedAt": "2026-12-04T13:40:35.126Z"
+    "rebuildRequestedAt": "2026-12-04T21:54:33.735Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
