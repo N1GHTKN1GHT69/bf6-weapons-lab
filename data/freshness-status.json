@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "detectedAt": "2026-12-02T01:52:29.418Z",
+  "detectedAt": "2026-12-08T02:52:34.330Z",
   "official": {
-    "gameVersion": "2.1.2.5",
-    "publishedDate": "2026-11-25",
-    "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-2-5",
-    "contentHash": "3ce5d7589a75ed63409ba09695df41f938ac481d8bb36835a0b9bb40aaa916e3"
+    "gameVersion": "2.1.3.0",
+    "publishedDate": "2026-12-07",
+    "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+    "contentHash": "be20ea83583d7a99a5968bdacfb0724004fbf001c73f6d65734d2aff711375fb"
   },
   "verified": {
     "gameVersion": "1.4.1.5",
@@ -20,7 +20,7 @@
     "declaredGameVersions": [
       "1.3.3.0"
     ],
-    "observedCommit": "c4b61b8d5a44782e10eda6abaf976023c8a5f96f",
+    "observedCommit": "11af17926a96c500272502deaf07d8b8e65d13ef",
     "changedFiles": [
       "weapons.json",
       "attachments.json",
@@ -30,15 +30,25 @@
   },
   "state": "verification-pending",
   "combatImpact": "combat-relevant-or-unknown",
-  "matchedTerms": [],
+  "matchedTerms": [
+    "weapons",
+    "attachment",
+    "ammunition",
+    "damage",
+    "recoil",
+    "reload",
+    "magazine",
+    "armour",
+    "new weapon"
+  ],
   "pending": {
-    "upstreamCommit": "c4b61b8d5a44782e10eda6abaf976023c8a5f96f",
-    "rebuildRequestedAt": "2026-12-07T12:58:27.553Z"
+    "upstreamCommit": "11af17926a96c500272502deaf07d8b8e65d13ef",
+    "rebuildRequestedAt": "2026-12-08T02:52:34.330Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
     "blockedAt": "1.4.2.0",
-    "reconciledAt": "2026-12-02T01:52:34.106Z",
+    "reconciledAt": "2026-12-08T02:52:38.831Z",
     "patches": [
       {
         "version": "1.4.1.0",
@@ -80,12 +90,12 @@
       "vssm"
     ],
     "bridgedToLive": {
-      "liveGameVersion": "2.1.2.5",
+      "liveGameVersion": "2.1.3.0",
       "current": true,
       "interveningPatches": [
         "1.4.2.5"
       ],
-      "reason": "every patch between 1.4.2.0 and 2.1.2.5 (1.4.2.5) was read in full at first party and changed no numeric weapon statistic"
+      "reason": "every patch between 1.4.2.0 and 2.1.3.0 (1.4.2.5) was read in full at first party and changed no numeric weapon statistic"
     }
   }
 }
