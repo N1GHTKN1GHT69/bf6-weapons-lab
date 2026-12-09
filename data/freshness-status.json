@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "detectedAt": "2026-12-08T14:07:29.633Z",
+  "detectedAt": "2026-12-09T14:34:08.465Z",
   "official": {
     "gameVersion": "2.1.3.0",
     "publishedDate": "2026-12-07",
     "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
-    "contentHash": "711ab24a5b93a463bf947f5af485c2eb4fde9cc4740ca488b2eaf9bf7da9a9cf"
+    "contentHash": "295c31793b2a9ad9be95cb679a4d0e7dc6ad30a8576d6e800b0d84602fd5c135"
   },
   "verified": {
     "gameVersion": "1.4.1.5",
@@ -20,7 +20,7 @@
     "declaredGameVersions": [
       "1.3.3.0"
     ],
-    "observedCommit": "4d662bbfccc767859c228943a28e8b3a8a95001c",
+    "observedCommit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
     "changedFiles": [
       "weapons.json",
       "attachments.json",
@@ -42,13 +42,13 @@
     "new weapon"
   ],
   "pending": {
-    "upstreamCommit": "4d662bbfccc767859c228943a28e8b3a8a95001c",
-    "rebuildRequestedAt": "2026-12-09T01:13:18.095Z"
+    "upstreamCommit": "f86e5bed4cb2a7c49d1bf7c1f4d72ee04c1c0404",
+    "rebuildRequestedAt": "2026-12-09T14:34:08.465Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
     "blockedAt": "1.4.2.0",
-    "reconciledAt": "2026-12-08T14:07:34.101Z",
+    "reconciledAt": "2026-12-09T14:34:13.038Z",
     "patches": [
       {
         "version": "1.4.1.0",
