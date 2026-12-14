@@ -43,7 +43,7 @@
   ],
   "pending": {
     "upstreamCommit": "2a6aaa7e019affca1fbd48474743623638e49c27",
-    "rebuildRequestedAt": "2026-12-13T09:30:35.647Z"
+    "rebuildRequestedAt": "2026-12-14T01:40:08.318Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
