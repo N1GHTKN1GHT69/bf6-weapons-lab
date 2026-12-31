@@ -20,7 +20,7 @@
     "declaredGameVersions": [
       "1.3.3.0"
     ],
-    "observedCommit": "27c66b1cb7dae73ce67acc9674eaecb29ec39879",
+    "observedCommit": "8b9cbbee234ea19730dc3fce7ef3cbdf2d326397",
     "changedFiles": [
       "weapons.json",
       "attachments.json",
@@ -42,8 +42,8 @@
     "new weapon"
   ],
   "pending": {
-    "upstreamCommit": "27c66b1cb7dae73ce67acc9674eaecb29ec39879",
-    "rebuildRequestedAt": "2026-12-30T21:56:27.508Z"
+    "upstreamCommit": "8b9cbbee234ea19730dc3fce7ef3cbdf2d326397",
+    "rebuildRequestedAt": "2026-12-31T10:28:04.752Z"
   },
   "patchReconciliation": {
     "verifiedCombatVersion": "1.4.1.5",
